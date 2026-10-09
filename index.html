@@ -2,10 +2,8 @@
 <html lang="bn">
 <head>
     <meta charset="UTF-8">
-    <!-- জুম বন্ধ করার জন্য viewport আপডেট করা হয়েছে -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     
-    <!-- ক্যাশ ক্লিয়ার করার অটোমেটিক কোড -->
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
@@ -25,7 +23,6 @@
 
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background: var(--light); color: var(--dark); -webkit-tap-highlight-color: transparent;}
         
-        /* লোগো সহ হেডার ডিজাইন */
         header { background: var(--primary); color: white; padding: 15px; box-shadow: 0 4px 10px rgba(211, 47, 47, 0.3); position: sticky; top: 0; z-index: 100; }
         .header-container { display: flex; align-items: center; justify-content: center; gap: 12px; max-width: 600px; margin: 0 auto; }
         .header-logo { width: 55px; height: 55px; border-radius: 50%; background: #ffffff; padding: 2px; object-fit: cover; flex-shrink: 0; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
@@ -94,7 +91,6 @@
         .badge-noti { background: #d32f2f; color: white; border-radius: 50%; padding: 3px 8px; font-size: 12px; margin-left: 5px; box-shadow: 0 2px 5px rgba(211,47,47,0.4); animation: pulse 1.5s infinite;}
         @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
 
-        /* প্রফেশনাল প্রোফাইল কার্ড ডিজাইন */
         .profile-card { background: var(--bg-card); padding: 25px 20px; border-radius: 16px; box-shadow: 0 8px 25px rgba(0,0,0,0.06); text-align: center; border-top: 6px solid #00796b; margin-top: 20px; position: relative;}
         .profile-card .info-container { background: #fff; padding: 5px 15px; border-radius: 12px; border: 1px solid #edf2f7; text-align: left; margin-top: 20px;}
         .profile-card .info-row { padding: 12px 0; font-size: 15px; border-bottom: 1px dashed #e2e8f0; display: flex; justify-content: space-between; align-items: center; color: #4a5568;}
@@ -102,13 +98,11 @@
         .profile-card .info-label { font-weight: 600; color: #2d3748; }
         .profile-card .info-value { font-weight: 500; text-align: right; }
 
-        /* ইনবক্স মেসেজ কার্ড */
         .inbox-card { background: #e3f2fd; border-left: 5px solid #1976d2; padding: 15px; border-radius: 8px; margin-bottom: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
         .inbox-card h4 { margin: 0 0 5px 0; color: #1976d2; font-size: 16px; display: flex; justify-content: space-between; align-items: center;}
         .inbox-card p { margin: 0; font-size: 14px; color: #444; line-height: 1.5; }
         .inbox-date { font-size: 11px; color: #888; font-weight: normal; }
 
-        /* সুন্দর কাস্টম মোডাল পপ-আপ ডিজাইন */
         .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 1000; justify-content: center; align-items: center; backdrop-filter: blur(3px);}
         .modal-content { background: white; padding: 25px 20px; border-radius: 16px; text-align: center; width: 85%; max-width: 330px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); animation: scaleUp 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);}
         .modal-content h3 { margin-top: 0; color: #d32f2f; font-size: 20px;}
@@ -117,7 +111,6 @@
         .modal-btn-cancel { background: #607d8b; }
         @keyframes scaleUp { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 
-        /* অ্যাকর্ডিয়ন / ড্রপডাউন স্টাইল */
         .accordion-header { background: #00796b; color: white; padding: 14px 18px; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 16px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
         .accordion-body { display: none; background: #fff; padding: 15px; border: 1.5px solid #e0e0e0; border-radius: 8px; margin-bottom: 15px; }
 
@@ -132,7 +125,6 @@
         .marquee-content { display: inline-block; padding-left: 100%; animation: marquee 14s linear infinite; font-weight: bold; color: #d32f2f; }
         @keyframes marquee { 0% { transform: translateX(0%); } 100% { transform: translateX(-100%); } }
 
-        /* গ্রিটিংস স্লাইডার */
         .greeting-slider-box { background: linear-gradient(135deg, #00796b, #1976d2); color: white; padding: 15px; border-radius: var(--border-radius); box-shadow: var(--shadow); margin-top: 20px; overflow: hidden; position: relative; border-left: 6px solid #ff9800; }
         .greeting-marquee { width: 100%; overflow: hidden; white-space: nowrap; box-sizing: border-box; }
         .greeting-marquee-content { display: inline-block; padding-left: 100%; animation: marqueeGreeting 14s linear infinite; font-weight: bold; font-size: 16px; color: #ffffff; }
@@ -143,12 +135,22 @@
 
         .union-list { list-style: none; padding: 0; margin: 0; }
         .union-list li { background: var(--bg-card); padding: 16px; margin-bottom: 10px; border-radius: 8px; box-shadow: var(--shadow); border-left: 5px solid #00796b; font-weight: bold; color: #444; cursor: pointer; transition: transform 0.2s;}
+        .union-list li.advisory { border-left: 5px solid #f57c00; }
         .union-list li:active { transform: scale(0.98); }
 
         .hotline-link { color: #1976d2; text-decoration: none; font-weight: bold; background: #e3f2fd; padding: 5px 10px; border-radius: 6px; display: inline-block; margin-top: 4px; transition: background 0.2s;}
         
         .committee-card { background: linear-gradient(145deg, #ffffff, #f0f4f4); border: 1px solid #d2dede; border-left: 6px solid #00796b; padding: 22px; border-radius: 16px; margin-bottom: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
         .committee-card p { margin: 8px 0; font-size: 16px; color: #333; line-height: 1.7; font-weight: 500; border-bottom: 1px dashed #e0e0e0; padding-bottom: 6px; }
+
+        .committee-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px; margin-bottom: 25px;}
+        .comm-member-card { background: white; border-radius: 12px; padding: 15px 10px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.08); border-top: 4px solid #00796b; cursor:pointer; transition: transform 0.2s;}
+        .comm-member-card.advisory { border-top: 4px solid #f57c00; }
+        .comm-member-card:active { transform: scale(0.96); }
+        .comm-member-card img { width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 3px solid #00796b; margin-bottom: 10px;}
+        .comm-member-card.advisory img { border: 3px solid #f57c00; }
+        .comm-member-card h4 { margin:0; font-size: 15px; color:#d32f2f; font-weight: bold; line-height: 1.2;}
+        .comm-member-card p { margin:5px 0 0; font-size:12px; color:#555; font-weight:600; background:#f0f4f4; padding:3px; border-radius:4px;}
 
         .post-card { background: #ffffff; border: 1px solid #e0e0e0; border-radius: 12px; margin-top: 15px; box-shadow: var(--shadow); overflow: hidden; }
         .post-card img { width: 100%; height: 200px; object-fit: cover; background: #eee; }
@@ -167,7 +169,6 @@
         .request-card p { margin: 4px 0; font-size: 14px; color: #444;}
         .btn-cancel-req { position: absolute; top: 12px; right: 12px; background: #ffebee; color: #d32f2f; border: 1px solid #ffcdd2; padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: bold; cursor: pointer; }
         
-        /* প্রিন্ট করার জন্য স্পেশাল CSS (শুধুমাত্র সার্টিফিকেট প্রিন্ট হবে) */
         @media print {
             body * { visibility: hidden; }
             #certificateContainer, #certificateContainer * { visibility: visible; }
@@ -177,7 +178,6 @@
             @page { margin: 0; }
         }
         
-        /* অসাধারণ সার্টিফিকেট ডিজাইন */
         .certificate-box { background: linear-gradient(to bottom, #ffffff, #f4fcf9); border: 10px double #00796b; padding: 40px 20px; border-radius: 16px; text-align: center; box-shadow: 0 8px 25px rgba(0,0,0,0.1); margin-top: 15px; position: relative; min-height: 400px;}
         .certificate-box h3 { color: #00796b; margin: 0; font-size: 24px; font-weight: 800; letter-spacing: 1px; }
         .certificate-box h2 { color: #d32f2f; margin: 15px 0 5px 0; font-family: 'Georgia', serif; font-size: 30px; }
@@ -195,7 +195,19 @@
         </div>
     </div>
 
-    <!-- লোগো সহ হেডার -->
+    <!-- রিপ্লাই এর জন্য আলাদা মডাল -->
+    <div id="replyModal" class="modal-overlay">
+        <div class="modal-content">
+            <h3 id="replyModalTitle" style="color:#1976d2;">রিপ্লাই দিন</h3>
+            <textarea id="replyModalText" rows="3" placeholder="আপনার মেসেজ এখানে লিখুন..." style="margin-top:10px;"></textarea>
+            <input type="hidden" id="replyModalTargetId">
+            <div class="modal-btn-group">
+                <button class="modal-btn modal-btn-cancel" onclick="document.getElementById('replyModal').style.display='none'">বাতিল</button>
+                <button class="modal-btn" style="background:#1976d2;" onclick="sendReplyMessage()">সেন্ড করুন</button>
+            </div>
+        </div>
+    </div>
+
     <header>
         <div class="header-container">
             <img src="logo.jpg" alt="Logo" class="header-logo" onerror="this.onerror=null; this.src='https://via.placeholder.com/55/ffffff/d32f2f?text=MKF'">
@@ -321,14 +333,14 @@
                         <h3 id="hpName">নাম</h3>
                         <p id="hpId">সদস্য নং:</p>
                     </div>
-                    <!-- হোমপেজেও নোটিফিকেশন ব্যাজ থাকবে -->
                     <div class="arrow">➔ <span id="hpNotiBadge" class="badge-noti" style="display:none;">!</span></div>
                 </div>
             </div>
 
+            <!-- অ্যাডমিন / নোটিশ প্যানেল বাটন -->
             <div class="form-box" id="adminPanelBtn" style="text-align: center; cursor: pointer; padding: 15px; margin-top: 20px; border-left: 5px solid #d81b60; display: none;" onclick="showScreen('adminScreen')">
-                <h3 style="margin: 0; color: #d81b60; font-size: 18px;">⚙️ অ্যাডমিন প্যানেল</h3>
-                <p style="margin: 5px 0 0; font-size: 14px; color: #666;">রক্তদাতা যুক্ত, মেসেজ পাঠানো ও কন্ট্রোল</p>
+                <h3 style="margin: 0; color: #d81b60; font-size: 18px;" id="adminPanelBtnTitle">⚙️ অ্যাডমিন প্যানেল</h3>
+                <p style="margin: 5px 0 0; font-size: 14px; color: #666;" id="adminPanelBtnDesc">রক্তদাতা যুক্ত, মেসেজ পাঠানো ও কন্ট্রোল</p>
             </div>
 
             <div class="section-heading">সাংগঠনিক নিউজ</div>
@@ -345,9 +357,16 @@
                 </div>
             </div>
 
+            <!-- মূল কমিটি বাটন -->
             <div class="form-box" style="text-align: center; cursor: pointer; padding: 15px; margin-top: 20px; border-left: 5px solid #00796b;" onclick="showScreen('upazilaCommitteeScreen')">
-                <h3 style="margin: 0; color: #00796b; font-size: 18px;">🏛️ উপজেলা কমিটি</h3>
-                <p style="margin: 5px 0 0; font-size: 14px; color: #666;">উপজেলা ও ইউনিয়ন কমিটি দেখতে ক্লিক করুন</p>
+                <h3 style="margin: 0; color: #00796b; font-size: 18px;">🏛️ উপজেলা ও ইউনিয়ন কমিটি</h3>
+                <p style="margin: 5px 0 0; font-size: 13px; color: #666;">কার্যনির্বাহী কমিটি দেখতে ক্লিক করুন</p>
+            </div>
+            
+            <!-- উপদেষ্টা কমিটি বাটন (আলাদা প্যানেল) -->
+            <div class="form-box" style="text-align: center; cursor: pointer; padding: 15px; margin-top: 15px; border-left: 5px solid #f57c00;" onclick="showScreen('advisoryUpazilaScreen')">
+                <h3 style="margin: 0; color: #f57c00; font-size: 18px;">🎓 উপদেষ্টা কমিটি</h3>
+                <p style="margin: 5px 0 0; font-size: 13px; color: #666;">উপজেলা ও ইউনিয়ন উপদেষ্টা দেখতে ক্লিক করুন</p>
             </div>
 
             <div class="section-heading">ক্যাটাগরি</div>
@@ -374,11 +393,11 @@
         <!-- অ্যাডমিন প্যানেল স্ক্রিন -->
         <div id="adminScreen" class="screen">
             <button class="back-btn" onclick="showScreen('homeScreen')">⬅ ফিরে যান</button>
-            <h2 class="text-center" style="color:#d81b60; border-bottom: 2px solid #d81b60; padding-bottom: 10px; margin-bottom: 20px;">অ্যাডমিন কন্ট্রোল প্যানেল</h2>
+            <h2 class="text-center" style="color:#d81b60; border-bottom: 2px solid #d81b60; padding-bottom: 10px; margin-bottom: 20px;">অ্যাডমিন প্যানেল</h2>
             
-            <div class="accordion-header" onclick="toggleAccordion('acc7')"><span>১. 💬 সদস্যদের SMS / মেসেজ পাঠান</span> <span>▼</span></div>
+            <div class="accordion-header admin-only-section" onclick="toggleAccordion('acc7')"><span>১. 💬 সদস্যদের SMS / মেসেজ পাঠান</span> <span>▼</span></div>
             <div id="acc7" class="accordion-body">
-                <p style="font-size: 13px; color: #666; margin-top: 0;">অ্যাপের মাধ্যমে সরাসরি সদস্যদের ইনবক্সে SMS পাঠান। এটি সবার প্রোফাইলে নোটিফিকেশন আকারে যাবে এবং পুশ নোটিফিকেশন ট্রিগার করবে।</p>
+                <p style="font-size: 13px; color: #666; margin-top: 0;">অ্যাপের মাধ্যমে সরাসরি সদস্যদের ইনবক্সে SMS পাঠান। (পুশ নোটিফিকেশন বন্ধ রাখা হয়েছে)।</p>
                 <label>কাকে SMS পাঠাবেন?</label>
                 <div class="radio-group" style="margin-bottom: 10px;">
                     <label><input type="radio" name="msgType" value="all" checked onchange="toggleAdminMsgTarget()"> সবাইকে (All)</label>
@@ -399,14 +418,14 @@
                 <button class="submit-btn" style="background:#1976d2;" onclick="sendAdminInboxMessage()">মেসেজ সেন্ড করুন</button>
             </div>
 
-            <div class="accordion-header" onclick="toggleAccordion('acc2')"><span>২. 🟢 অনলাইনে থাকা সদস্য (Live)</span> <span>▼</span></div>
+            <div class="accordion-header admin-only-section" onclick="toggleAccordion('acc2')"><span>২. 🟢 অনলাইনে থাকা সদস্য (Live)</span> <span>▼</span></div>
             <div id="acc2" class="accordion-body">
                 <div id="onlineUsersCount" style="font-weight: bold; color: #2e7d32; margin-bottom: 10px; font-size: 16px; text-align:center; background:#e8f5e9; padding:8px; border-radius:8px;">বর্তমান অনলাইন: লোড হচ্ছে...</div>
                 <div id="onlineUsersList" style="max-height: 250px; overflow-y: auto;"></div>
                 <button class="submit-btn" style="background:#388e3c; margin-top:10px;" onclick="loadOnlineUsers()">🔄 রিফ্রেশ করুন</button>
             </div>
 
-            <div class="accordion-header" onclick="toggleAccordion('acc1')"><span>৩. 🩸 নতুন রক্তদাতা যুক্ত করুন</span> <span>▼</span></div>
+            <div class="accordion-header admin-only-section" onclick="toggleAccordion('acc1')"><span>৩. 🩸 নতুন রক্তদাতা যুক্ত করুন</span> <span>▼</span></div>
             <div id="acc1" class="accordion-body">
                 <label>রক্তদাতার নাম:</label><input type="text" id="adminAddDonorName" placeholder="নাম দিন">
                 <label>রক্তের গ্রুপ:</label>
@@ -435,7 +454,7 @@
                 <button class="submit-btn" style="background:#00796b; margin-top:10px;" onclick="adminAddNewDonor()">রক্তদাতা সেভ করুন</button>
             </div>
 
-            <div class="accordion-header" onclick="toggleAccordion('acc4')"><span>৪. 💰 আর্থিক অনুদান তালিকা ও হিসাব</span> <span>▼</span></div>
+            <div class="accordion-header admin-only-section" onclick="toggleAccordion('acc4')"><span>৪. 💰 আর্থিক অনুদান তালিকা ও হিসাব</span> <span>▼</span></div>
             <div id="acc4" class="accordion-body">
                 <div id="adminDonationSummary" style="font-weight: bold; margin-bottom: 10px; color: #333;">মোট সংগ্রহ: ৳0</div>
                 <div style="overflow-x: auto;">
@@ -448,7 +467,7 @@
                 </div>
             </div>
 
-            <div class="accordion-header" onclick="toggleAccordion('acc3')"><span>৫. 🔍 সদস্য সার্চ, এডিট ও রিমুভ</span> <span>▼</span></div>
+            <div class="accordion-header admin-only-section" onclick="toggleAccordion('acc3')"><span>৫. 🔍 সদস্য সার্চ, এডিট ও রিমুভ</span> <span>▼</span></div>
             <div id="acc3" class="accordion-body">
                 <div id="adminTotalMembersCount" style="background: #e0f2f1; color: #00796b; padding: 10px; border-radius: 8px; font-weight: bold; margin-bottom: 15px; text-align: center;">মোট সদস্য ফরম পূরণ করেছেন: গণনা হচ্ছে...</div>
                 <label>নাম, নাম্বার বা সদস্য নং (যেমন: MKF-0001):</label>
@@ -457,30 +476,91 @@
                 <div id="adminMemberResult" style="margin-top: 15px;"></div>
             </div>
 
-            <div class="accordion-header" onclick="toggleAccordion('acc8')"><span>৬. 🏛️ কমিটি ম্যানেজমেন্ট (পিন: 1234)</span> <span>▼</span></div>
-            <div id="acc8" class="accordion-body">
+            <!-- নতুন সম্পূর্ণ আলাদা: কার্যনির্বাহী কমিটি প্যানেল -->
+            <div class="accordion-header admin-only-section" onclick="toggleAccordion('accMainComm')"><span>৬. 🏛️ কার্যনির্বাহী কমিটি ম্যানেজমেন্ট</span> <span>▼</span></div>
+            <div id="accMainComm" class="accordion-body">
+                <p style="font-size:13px; color:#666;">সদস্যদের উপজেলা বা ইউনিয়ন কার্যনির্বাহী কমিটিতে যুক্ত করুন।</p>
                 <label>কমিটি সিলেক্ট করুন:</label>
-                <select id="adminCommitteeType" onchange="loadCommitteeDataForAdmin()">
-                    <option value="upazila">উপজেলা কমিটি</option>
-                    <option value="১নং উত্তর চর আবাবিল">১নং উত্তর চর আবাবিল ইউনিয়ন</option>
-                    <option value="২নং উত্তর চর বংশী">২নং উত্তর চর বংশী ইউনিয়ন</option>
-                    <option value="৩নং চরমোহনা">৩নং চরমোহনা ইউনিয়ন</option>
-                    <option value="৪নং সোনাপুর">৪নং সোনাপুর ইউনিয়ন</option>
-                    <option value="৫নং চরপাতা">৫নং চরপাতা ইউনিয়ন</option>
-                    <option value="৬নং কেরোয়া">৬নং কেরোয়া ইউনিয়ন</option>
-                    <option value="৭নং বামনী">৭নং বামনী ইউনিয়ন</option>
-                    <option value="৮নং দক্ষিন চর বংশী">৮নং দক্ষিন চর বংশী ইউনিয়ন</option>
-                    <option value="৯নং দক্ষিন চর আবাবিল">৯নং দক্ষিন চর আবাবিল ইউনিয়ন</option>
-                    <option value="১০নং রায়পুর">১০নং রায়পুর ইউনিয়ন</option>
+                <select id="adminMainCommitteeType" onchange="loadAdminMainCommMembers()">
+                    <option value="upazila">উপজেলা কার্যনির্বাহী</option>
+                    <option value="১নং উত্তর চর আবাবিল">১নং উত্তর চর আবাবিল কার্যনির্বাহী</option>
+                    <option value="২নং উত্তর চর বংশী">২নং উত্তর চর বংশী কার্যনির্বাহী</option>
+                    <option value="৩নং চরমোহনা">৩নং চরমোহনা কার্যনির্বাহী</option>
+                    <option value="৪নং সোনাপুর">৪নং সোনাপুর কার্যনির্বাহী</option>
+                    <option value="৫নং চরপাতা">৫নং চরপাতা কার্যনির্বাহী</option>
+                    <option value="৬নং কেরোয়া">৬নং কেরোয়া কার্যনির্বাহী</option>
+                    <option value="৭নং বামনী">৭নং বামনী কার্যনির্বাহী</option>
+                    <option value="৮নং দক্ষিন চর বংশী">৮নং দক্ষিন চর বংশী কার্যনির্বাহী</option>
+                    <option value="৯নং দক্ষিন চর আবাবিল">৯নং দক্ষিন চর আবাবিল কার্যনির্বাহী</option>
+                    <option value="১০নং রায়পুর">১০নং রায়পুর কার্যনির্বাহী</option>
                 </select>
-                <label>কমিটির বিবরণ ও সদস্য তালিকা:</label>
-                <textarea id="adminCommitteeDesc" rows="6" placeholder="সভাপতি - ...&#10;সেক্রেটারি - ...&#10;১ - ..."></textarea>
-                <label>অ্যাডমিন পিন:</label>
-                <input type="password" id="adminPinInput" placeholder="পিন দিন">
-                <button class="submit-btn" style="background:#00796b;" onclick="saveCommitteeData()">কমিটি আপডেট করুন</button>
+                
+                <div style="background:#f4f7f6; padding:10px; border-radius:8px; border: 1px solid #ddd; margin-bottom: 15px; margin-top:10px;">
+                    <label style="color:#1976d2;">🔍 নিবন্ধিত সদস্য খুঁজুন:</label>
+                    <input type="text" id="adminMainCommSearchInput" placeholder="নাম বা মোবাইল নাম্বার..." onkeyup="searchUserForMainComm()">
+                    <div id="adminMainCommSearchResult" style="background:#fff; border:1px solid #ddd; max-height:150px; overflow-y:auto; margin-bottom:10px; border-radius:4px; display:none;"></div>
+                    
+                    <input type="hidden" id="adminMainCommSelectedUid">
+                    <div id="adminMainCommSelectedDisplay" style="color:#388e3c; font-weight:bold; margin-bottom:10px;"></div>
+
+                    <label>সংগঠনে পদবী (উদাঃ সভাপতি):</label>
+                    <input type="text" id="adminMainCommRole" placeholder="পদবী লিখুন">
+                    
+                    <label>ক্রমিক নং (সিরিয়াল 1, 2, 3...):</label>
+                    <input type="number" id="adminMainCommPriority" placeholder="প্রোফাইল শো করার সিরিয়াল">
+                    
+                    <label>অ্যাডমিন পিন:</label>
+                    <input type="password" id="adminMainCommPin" placeholder="পিন দিন">
+                    
+                    <button class="submit-btn" style="background:#00796b;" onclick="addMemberToMainComm()">কমিটিতে যুক্ত করুন</button>
+                </div>
+                <h4 style="color:#d32f2f; border-bottom:1px solid #ccc; padding-bottom:5px;">বর্তমান সদস্যরা:</h4>
+                <div id="adminCurrentMainCommMembers">লোড হচ্ছে...</div>
             </div>
 
-            <div class="accordion-header" onclick="toggleAccordion('acc5')"><span>৭. 📸 কার্যক্রম ও পোস্ট (যুক্ত ও ডিলেট)</span> <span>▼</span></div>
+            <!-- নতুন সম্পূর্ণ আলাদা: উপদেষ্টা কমিটি প্যানেল -->
+            <div class="accordion-header admin-only-section" onclick="toggleAccordion('accAdvComm')"><span>৭. 🎓 উপদেষ্টা কমিটি ম্যানেজমেন্ট</span> <span>▼</span></div>
+            <div id="accAdvComm" class="accordion-body">
+                <p style="font-size:13px; color:#666;">সদস্যদের উপজেলা বা ইউনিয়ন উপদেষ্টা কমিটিতে যুক্ত করুন।</p>
+                <label>কমিটি সিলেক্ট করুন:</label>
+                <select id="adminAdvCommitteeType" onchange="loadAdminAdvCommMembers()">
+                    <option value="upazila">উপজেলা উপদেষ্টা</option>
+                    <option value="১নং উত্তর চর আবাবিল">১নং উত্তর চর আবাবিল উপদেষ্টা</option>
+                    <option value="২নং উত্তর চর বংশী">২নং উত্তর চর বংশী উপদেষ্টা</option>
+                    <option value="৩নং চরমোহনা">৩নং চরমোহনা উপদেষ্টা</option>
+                    <option value="৪নং সোনাপুর">৪নং সোনাপুর উপদেষ্টা</option>
+                    <option value="৫নং চরপাতা">৫নং চরপাতা উপদেষ্টা</option>
+                    <option value="৬নং কেরোয়া">৬নং কেরোয়া উপদেষ্টা</option>
+                    <option value="৭নং বামনী">৭নং বামনী উপদেষ্টা</option>
+                    <option value="৮নং দক্ষিন চর বংশী">৮নং দক্ষিন চর বংশী উপদেষ্টা</option>
+                    <option value="৯নং দক্ষিন চর আবাবিল">৯নং দক্ষিন চর আবাবিল উপদেষ্টা</option>
+                    <option value="১০নং রায়পুর">১০নং রায়পুর উপদেষ্টা</option>
+                </select>
+                
+                <div style="background:#fff3e0; padding:10px; border-radius:8px; border: 1px solid #ffe0b2; margin-bottom: 15px; margin-top:10px;">
+                    <label style="color:#e65100;">🔍 নিবন্ধিত সদস্য খুঁজুন:</label>
+                    <input type="text" id="adminAdvCommSearchInput" placeholder="নাম বা মোবাইল নাম্বার..." onkeyup="searchUserForAdvComm()">
+                    <div id="adminAdvCommSearchResult" style="background:#fff; border:1px solid #ddd; max-height:150px; overflow-y:auto; margin-bottom:10px; border-radius:4px; display:none;"></div>
+                    
+                    <input type="hidden" id="adminAdvCommSelectedUid">
+                    <div id="adminAdvCommSelectedDisplay" style="color:#388e3c; font-weight:bold; margin-bottom:10px;"></div>
+
+                    <label>সংগঠনে পদবী (উদাঃ প্রধান উপদেষ্টা):</label>
+                    <input type="text" id="adminAdvCommRole" placeholder="পদবী লিখুন">
+                    
+                    <label>ক্রমিক নং (সিরিয়াল 1, 2, 3...):</label>
+                    <input type="number" id="adminAdvCommPriority" placeholder="প্রোফাইল শো করার সিরিয়াল">
+                    
+                    <label>অ্যাডমিন পিন:</label>
+                    <input type="password" id="adminAdvCommPin" placeholder="পিন দিন">
+                    
+                    <button class="submit-btn" style="background:#f57c00;" onclick="addMemberToAdvComm()">উপদেষ্টা কমিটিতে যুক্ত করুন</button>
+                </div>
+                <h4 style="color:#d32f2f; border-bottom:1px solid #ccc; padding-bottom:5px;">বর্তমান উপদেষ্টারা:</h4>
+                <div id="adminCurrentAdvCommMembers">লোড হচ্ছে...</div>
+            </div>
+
+            <div class="accordion-header admin-only-section" onclick="toggleAccordion('acc5')"><span>৮. 📸 কার্যক্রম ও পোস্ট (যুক্ত ও ডিলেট)</span> <span>▼</span></div>
             <div id="acc5" class="accordion-body">
                 <h4 style="color:#388e3c; margin-top:0;">📝 নতুন পোস্ট করুন:</h4>
                 <label>ক্যাটাগরি নির্বাচন করুন:</label>
@@ -519,14 +599,26 @@
                 <div id="adminDeleteListContainer" style="margin-top: 10px; max-height: 300px; overflow-y: auto;"></div>
             </div>
 
-            <div class="accordion-header" onclick="toggleAccordion('acc6')"><span>৮. 📢 সাংগঠনিক নিউজ ম্যানেজমেন্ট</span> <span>▼</span></div>
+            <div class="accordion-header" id="acc6Header" onclick="toggleAccordion('acc6')"><span>৯. 📢 সাংগঠনিক নিউজ ম্যানেজমেন্ট</span> <span>▼</span></div>
             <div id="acc6" class="accordion-body">
                 <textarea id="adminNewsInput" rows="3" placeholder="নতুন নিউজ লিখুন..."></textarea>
                 <button class="submit-btn" style="background:#00796b; margin-top: 10px;" onclick="updateAdminNews()">নিউজ পাবলিশ করুন</button>
                 <button class="submit-btn btn-outline" style="color:#d32f2f; border-color:#d32f2f; margin-top:10px;" onclick="deleteAdminNews()">নিউজ ডিলেট করুন</button>
             </div>
+            
+            <div class="accordion-header admin-only-section" onclick="toggleAccordion('acc9')"><span>১০. 🔑 নোটিশ এক্সেস দিন</span> <span>▼</span></div>
+            <div id="acc9" class="accordion-body">
+                <p style="font-size:13px; color:#666;">অন্য যেকোনো সদস্যকে সাংগঠনিক নিউজ আপডেট করার পারমিশন দিন।</p>
+                <label>সদস্য আইডি (যাকে এক্সেস দেবেন):</label>
+                <input type="text" id="noticeAccessUserId" placeholder="MKF-0001">
+                <div style="display:flex; gap:10px; margin-top:10px;">
+                    <button class="submit-btn" style="background:#388e3c; flex:1;" onclick="grantNoticeAccess(true)">এক্সেস দিন</button>
+                    <button class="submit-btn" style="background:#d32f2f; flex:1;" onclick="grantNoticeAccess(false)">রিমুভ করুন</button>
+                </div>
+            </div>
         </div>
 
+        <!-- মেম্বার এডিট স্ক্রিন -->
         <div id="adminEditMemberScreen" class="screen">
             <button class="back-btn" onclick="showScreen('adminScreen')">⬅ ফিরে যান</button>
             <h2 class="text-center" style="color:#d32f2f; border-bottom: 2px solid #d32f2f; padding-bottom: 10px; margin-bottom: 20px;">সদস্যের তথ্য এডিট ও রিমুভ</h2>
@@ -564,7 +656,7 @@
                 <label>সর্বশেষ রক্তদানের তারিখ:</label><input type="date" id="adminEditLastDonationDate">
                 <label>মোবাইল নাম্বারঃ</label><input type="tel" id="adminEditPhone">
                 <button class="submit-btn" style="background:#1976d2; margin-top: 10px;" onclick="saveAdminMemberEdit()">তথ্য আপডেট করুন</button>
-                <button class="btn-delete-member" onclick="deleteAdminMember()">✖ এই সদস্যকে সিস্টেম ও ডাটাবেস থেকে পার্মানেন্ট রিমুভ করুন</button>
+                <button class="btn-delete-member" onclick="deleteAdminMember()" style="background:#ffebee; color:#d32f2f; border:1px solid #ffcdd2; padding:12px; width:100%; border-radius:8px; font-weight:bold; cursor:pointer; margin-top:15px;">✖ এই সদস্যকে সিস্টেম ও ডাটাবেস থেকে রিমুভ করুন</button>
             </div>
         </div>
 
@@ -576,9 +668,10 @@
         <div id="medicalScreen" class="screen"><button class="back-btn" onclick="showScreen('homeScreen')">⬅ হোমে ফিরে যান</button><h2 class="text-center" style="color:#d81b60;">মেডিকেল সেবা</h2><div id="catData_medicalScreen">লোড হচ্ছে...</div></div>
         <div id="itScreen" class="screen"><button class="back-btn" onclick="showScreen('homeScreen')">⬅ হোমে ফিরে যান</button><h2 class="text-center" style="color:#3949ab;">আইটি ও দক্ষতা উন্নয়ন</h2><div id="catData_itScreen">লোড হচ্ছে...</div></div>
 
+        <!-- ================= মূল (কার্যনির্বাহী) কমিটি স্ক্রিনসমূহ ================= -->
         <div id="upazilaCommitteeScreen" class="screen">
             <button class="back-btn" onclick="showScreen('homeScreen')">⬅ হোমে ফিরে যান</button>
-            <h2 class="text-center" style="color:#00796b; border-bottom: 2px solid #00796b; padding-bottom: 10px; margin-bottom: 20px;">উপজেলা কমিটি</h2>
+            <h2 class="text-center" style="color:#00796b; border-bottom: 2px solid #00796b; padding-bottom: 10px; margin-bottom: 20px;">উপজেলা কার্যনির্বাহী কমিটি</h2>
             <div class="form-box text-center" style="margin-bottom: 15px;">
                 <button class="submit-btn" style="background: #1976d2;" onclick="showScreen('unionCommitteeScreen')">🗺️ ইউনিয়ন কমিটি সমূহ দেখুন</button>
             </div>
@@ -587,7 +680,7 @@
 
         <div id="unionCommitteeScreen" class="screen">
             <button class="back-btn" onclick="showScreen('upazilaCommitteeScreen')">⬅ ফিরে যান</button>
-            <h2 class="text-center" style="color:#1976d2; border-bottom: 2px solid #1976d2; padding-bottom: 10px; margin-bottom: 20px;">ইউনিয়ন কমিটি সমূহ</h2>
+            <h2 class="text-center" style="color:#1976d2; border-bottom: 2px solid #1976d2; padding-bottom: 10px; margin-bottom: 20px;">ইউনিয়ন কার্যনির্বাহী কমিটি সমূহ</h2>
             <ul class="union-list" id="unionListContainer">
                 <li onclick="openUnionDetail('১নং উত্তর চর আবাবিল')">১নং উত্তর চর আবাবিল ইউনিয়ন</li>
                 <li onclick="openUnionDetail('২নং উত্তর চর বংশী')">২নং উত্তর চর বংশী ইউনিয়ন</li>
@@ -604,8 +697,60 @@
 
         <div id="unionDetailScreen" class="screen">
             <button class="back-btn" onclick="showScreen('unionCommitteeScreen')">⬅ ফিরে যান</button>
-            <h2 class="text-center" id="unionDetailTitle" style="color:#00796b; border-bottom: 2px solid #00796b; padding-bottom: 10px; margin-bottom: 20px;">ইউনিয়ন কমিটি</h2>
+            <h2 class="text-center" id="unionDetailTitle" style="color:#00796b; border-bottom: 2px solid #00796b; padding-bottom: 10px; margin-bottom: 20px;">ইউনিয়ন কার্যনির্বাহী কমিটি</h2>
             <div id="unionDetailContent">লোড হচ্ছে...</div>
+        </div>
+
+        <!-- ================= উপদেষ্টা কমিটি স্ক্রিনসমূহ ================= -->
+        <div id="advisoryUpazilaScreen" class="screen">
+            <button class="back-btn" onclick="showScreen('homeScreen')">⬅ হোমে ফিরে যান</button>
+            <h2 class="text-center" style="color:#f57c00; border-bottom: 2px solid #f57c00; padding-bottom: 10px; margin-bottom: 20px;">উপজেলা উপদেষ্টা কমিটি</h2>
+            <div class="form-box text-center" style="margin-bottom: 15px;">
+                <button class="submit-btn" style="background: #f57c00;" onclick="showScreen('advisoryUnionListScreen')">🗺️ ইউনিয়ন উপদেষ্টা কমিটি সমূহ</button>
+            </div>
+            <div id="advisoryUpazilaContent">লোড হচ্ছে...</div>
+        </div>
+
+        <div id="advisoryUnionListScreen" class="screen">
+            <button class="back-btn" onclick="showScreen('advisoryUpazilaScreen')">⬅ ফিরে যান</button>
+            <h2 class="text-center" style="color:#f57c00; border-bottom: 2px solid #f57c00; padding-bottom: 10px; margin-bottom: 20px;">ইউনিয়ন উপদেষ্টা কমিটি সমূহ</h2>
+            <ul class="union-list">
+                <li class="advisory" onclick="openAdvisoryUnionDetail('১নং উত্তর চর আবাবিল')">১নং উত্তর চর আবাবিল ইউনিয়ন</li>
+                <li class="advisory" onclick="openAdvisoryUnionDetail('২নং উত্তর চর বংশী')">২নং উত্তর চর বংশী ইউনিয়ন</li>
+                <li class="advisory" onclick="openAdvisoryUnionDetail('৩নং চরমোহনা')">৩নং চরমোহনা ইউনিয়ন</li>
+                <li class="advisory" onclick="openAdvisoryUnionDetail('৪নং সোনাপুর')">৪নং সোনাপুর ইউনিয়ন</li>
+                <li class="advisory" onclick="openAdvisoryUnionDetail('৫নং চরপাতা')">৫নং চরপাতা ইউনিয়ন</li>
+                <li class="advisory" onclick="openAdvisoryUnionDetail('৬নং কেরোয়া')">৬নং কেরোয়া ইউনিয়ন</li>
+                <li class="advisory" onclick="openAdvisoryUnionDetail('৭নং বামনী')">৭নং বামনী ইউনিয়ন</li>
+                <li class="advisory" onclick="openAdvisoryUnionDetail('৮নং দক্ষিন চর বংশী')">৮নং দক্ষিন চর বংশী ইউনিয়ন</li>
+                <li class="advisory" onclick="openAdvisoryUnionDetail('৯নং দক্ষিন চর আবাবিল')">৯নং দক্ষিন চর আবাবিল ইউনিয়ন</li>
+                <li class="advisory" onclick="openAdvisoryUnionDetail('১০নং রায়পুর')">১০নং রায়পুর ইউনিয়ন</li>
+            </ul>
+        </div>
+
+        <div id="advisoryUnionDetailScreen" class="screen">
+            <button class="back-btn" onclick="showScreen('advisoryUnionListScreen')">⬅ ফিরে যান</button>
+            <h2 class="text-center" id="advisoryUnionDetailTitle" style="color:#f57c00; border-bottom: 2px solid #f57c00; padding-bottom: 10px; margin-bottom: 20px;">ইউনিয়ন উপদেষ্টা কমিটি</h2>
+            <div id="advisoryUnionDetailContent">লোড হচ্ছে...</div>
+        </div>
+        <!-- ========================================================= -->
+
+        <div id="publicProfileScreen" class="screen">
+            <button class="back-btn" onclick="goBackFromPublicProfile()">⬅ ফিরে যান</button>
+            <div id="publicProfileContent"></div>
+        </div>
+
+        <div id="committeeMessagingScreen" class="screen">
+            <button class="back-btn" onclick="showScreen('profileScreen')">⬅ প্রোফাইলে ফিরে যান</button>
+            <h2 class="text-center" style="color:#d81b60; border-bottom: 2px solid #d81b60; padding-bottom: 10px; margin-bottom: 20px;">কমিটি মেসেজিং</h2>
+            <div class="form-box">
+                <p style="font-size:14px; color:#555;">আপনি যে কমিটিতে যুক্ত আছেন, শুধুমাত্র সেই কমিটির কার্যনির্বাহী এবং উপদেষ্টা সদস্যদের মেসেজ পাঠাতে পারবেন।</p>
+                <label>কমিটি নির্বাচন করুন:</label>
+                <select id="myCommitteesSelect"></select>
+                <label>আপনার মেসেজ:</label>
+                <textarea id="myCommitteeMsgText" rows="4" placeholder="মেসেজ লিখুন..."></textarea>
+                <button class="submit-btn" style="background:#d81b60;" onclick="sendCommitteeMessage()">সদস্যদের সেন্ড করুন</button>
+            </div>
         </div>
 
         <div id="donationScreen" class="screen">
@@ -636,7 +781,6 @@
             </div>
         </div>
 
-        <!-- রক্তদাতা খুঁজুন স্ক্রিন -->
         <div id="bloodScreen" class="screen">
             <button class="back-btn" onclick="showScreen('homeScreen')">⬅ হোমে ফিরে যান</button>
             <h2 class="text-center" style="color:#d32f2f; border-bottom: 2px solid #d32f2f; padding-bottom: 10px; margin-bottom:20px;">রক্তদাতা খুঁজুন</h2>
@@ -714,22 +858,25 @@
             </div>
         </div>
 
-        <!-- প্রোফাইল পেজ (ইনবক্স ও রক্তের রিকুয়েস্ট সহ) -->
         <div id="profileScreen" class="screen">
             <button class="back-btn" onclick="showScreen('homeScreen')">⬅ হোমে ফিরে যান</button>
             <h2 class="text-center" style="color:#00796b;">আমার প্রোফাইল</h2>
             
             <div class="profile-card" id="userProfileCard" style="margin-top: 10px;"></div>
 
-            <!-- ইনবক্স বাটন -->
             <div class="form-box" style="text-align: center; cursor: pointer; padding: 15px; margin-top: 20px; border-left: 5px solid #1976d2; background: linear-gradient(135deg, #e3f2fd, #bbdefb); position: relative; border-radius: 15px; box-shadow: 0 4px 10px rgba(25,118,210,0.2);" onclick="showScreen('inboxScreen')">
                 <h3 style="margin: 0; color: #1976d2; font-size: 20px; font-weight: 800;">📥 ইনবক্স <span id="inboxBadge" class="badge-noti" style="display:none; position:absolute; right:20px; top:18px;">!</span></h3>
             </div>
+            
+            <div id="committeeMsgBtnContainer" style="display:none;">
+                <div class="form-box" style="text-align: center; cursor: pointer; padding: 15px; border-left: 5px solid #d81b60; background: #fce4ec; border-radius: 15px; margin-bottom:15px;" onclick="openCommitteeMessaging()">
+                    <h3 style="margin: 0; color: #d81b60; font-size: 18px; font-weight: 800;">📢 কমিটি মেসেজিং</h3>
+                    <p style="margin: 5px 0 0; font-size: 13px; color: #666;">কমিটির সদস্যদের মেসেজ দিন</p>
+                </div>
+            </div>
 
-            <!-- রক্তের রিকুয়েস্টের নোটিফিকেশন এরিয়া -->
             <div id="dynamicNotiArea"></div>
             
-            <!-- সার্টিফিকেট জেনারেটর -->
             <div class="form-box" style="border-left: 5px solid #d32f2f; margin-top: 20px;">
                 <h3 style="margin: 0; color: #d32f2f;">📜 রক্তদান প্রশংসাপত্র (Certificate)</h3>
                 <label>রক্তদানের তারিখ দিন:</label>
@@ -747,7 +894,6 @@
             </div>
         </div>
 
-        <!-- ইনবক্স স্ক্রিন (মেসেজ পড়ার জন্য) -->
         <div id="inboxScreen" class="screen">
             <button class="back-btn" onclick="showScreen('profileScreen')">⬅ প্রোফাইলে ফিরে যান</button>
             <h2 class="text-center" style="color:#1976d2; border-bottom: 2px solid #1976d2; padding-bottom: 10px; margin-bottom: 20px;">আমার ইনবক্স</h2>
@@ -827,9 +973,12 @@
         let globalRequests = []; 
         let globalCategoryPosts = {};
         let globalCommittees = {};
+        let allUsersData = {}; 
         let db;
         let autoSliderInterval; 
         let allInboxMessages = [];
+        let myCommitteeList = []; 
+        let currentPublicScreenSource = 'homeScreen';
 
         document.addEventListener("DOMContentLoaded", function() { setTimeout(initApp, 500); });
 
@@ -928,6 +1077,11 @@
         }
 
         function showScreen(screenId) {
+            let currentActive = document.querySelector('.screen.active');
+            if(currentActive && currentActive.id !== 'publicProfileScreen') {
+                currentPublicScreenSource = currentActive.id; 
+            }
+            
             document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
             document.getElementById(screenId).classList.add('active');
             
@@ -936,9 +1090,23 @@
                 loadAdminDonations(); 
                 loadAdminTotalMembersCount();
                 loadOnlineUsers();
+                
+                // চেক করছে কোন সেকশন ওপেন আছে কিনা
+                if (document.getElementById('accMainComm').style.display === 'block') loadAdminMainCommMembers();
+                if (document.getElementById('accAdvComm').style.display === 'block') loadAdminAdvCommMembers();
+                
+                if(globalUserData.phone !== ADMIN_PHONE && globalUserData.noticeAccess === true) {
+                    document.querySelectorAll('.admin-only-section').forEach(el => el.style.display = "none");
+                    document.getElementById('acc6Header').style.display = "flex";
+                } else {
+                    document.querySelectorAll('.accordion-header').forEach(el => el.style.display = "flex");
+                }
             }
             if(screenId === 'inboxScreen') { renderInboxMessages(); }
-            if(screenId === 'upazilaCommitteeScreen') { renderCommitteeView('upazila'); }
+            
+            if(screenId === 'upazilaCommitteeScreen') { renderSpecificCommitteeView('upazila', 'members', 'upazilaCommitteeContent'); }
+            if(screenId === 'advisoryUpazilaScreen') { renderSpecificCommitteeView('upazila', 'advisors', 'advisoryUpazilaContent'); }
+            
             if(['activitiesScreen', 'eduScreen', 'envScreen', 'fundScreen', 'awardScreen', 'medicalScreen', 'itScreen'].includes(screenId)) {
                 renderCategoryData(screenId);
             }
@@ -973,6 +1141,10 @@
             } else {
                 document.querySelectorAll('.accordion-body').forEach(b => b.style.display = "none");
                 el.style.display = "block";
+                
+                // যদি মূল বা উপদেষ্টা কমিটি অ্যাকর্ডিয়ন ওপেন হয় তবে ডেটা রিলোড করবে
+                if(id === 'accMainComm') loadAdminMainCommMembers();
+                if(id === 'accAdvComm') loadAdminAdvCommMembers();
             }
         }
 
@@ -990,27 +1162,22 @@
             let resDiv = document.getElementById("adminMsgSearchResult");
             if(query.length < 2) { resDiv.style.display = "none"; return; }
 
-            db.ref('users').once('value').then(snap => {
-                if(snap.exists()) {
-                    let users = snap.val();
-                    let html = "";
-                    Object.keys(users).forEach(k => {
-                        let u = users[k];
-                        let uName = (u.name || "").toLowerCase();
-                        let uPhone = (u.phone || "").toLowerCase();
-                        if(uName.includes(query) || uPhone.includes(query)) {
-                            html += `<div style="padding:10px; border-bottom:1px solid #eee; cursor:pointer;" onclick="selectMemberForSMS('${u.id}', '${u.name}')"><strong>${u.name}</strong> (${u.phone}) <br><span style="font-size:12px; color:#1976d2;">ID: ${u.id}</span></div>`;
-                        }
-                    });
-                    if(html !== "") {
-                        resDiv.innerHTML = html;
-                        resDiv.style.display = "block";
-                    } else {
-                        resDiv.innerHTML = "<div style='padding:10px; color:red;'>কোনো সদস্য পাওয়া যায়নি!</div>";
-                        resDiv.style.display = "block";
-                    }
+            let html = "";
+            Object.keys(allUsersData).forEach(k => {
+                let u = allUsersData[k];
+                let uName = (u.name || "").toLowerCase();
+                let uPhone = (u.phone || "").toLowerCase();
+                if(uName.includes(query) || uPhone.includes(query)) {
+                    html += `<div style="padding:10px; border-bottom:1px solid #eee; cursor:pointer;" onclick="selectMemberForSMS('${u.id}', '${u.name}')"><strong>${u.name}</strong> (${u.phone}) <br><span style="font-size:12px; color:#1976d2;">ID: ${u.id}</span></div>`;
                 }
             });
+            if(html !== "") {
+                resDiv.innerHTML = html;
+                resDiv.style.display = "block";
+            } else {
+                resDiv.innerHTML = "<div style='padding:10px; color:red;'>কোনো সদস্য পাওয়া যায়নি!</div>";
+                resDiv.style.display = "block";
+            }
         }
 
         function selectMemberForSMS(id, name) {
@@ -1019,29 +1186,18 @@
             document.getElementById("adminMsgSearchResult").style.display = "none";
         }
 
-        // --- পুশ নোটিফিকেশন পাঠানোর ব্যাকএন্ড ফাংশন (ব্যাকগ্রাউন্ড ও বন্ধ স্কিন সাপোর্ট সহ) ---
         function sendPushNotificationViaServer(titleText, bodyText) {
             var webAppUrl = "https://script.google.com/macros/s/AKfycbyeOXt3TfXjMyZooZ7E0x_Y-VWKzx6Lo4fJKRYWGJVfQ2JPvJ4EP64aD2YLEpW9Qz50/exec";
-
-            var messageData = {
-                title: titleText,
-                body: bodyText
-            };
+            
+            var formData = new URLSearchParams();
+            formData.append("title", titleText);
+            formData.append("body", bodyText);
 
             fetch(webAppUrl, {
                 method: "POST",
-                mode: "no-cors",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify(messageData)
-            })
-            .then(response => {
-                console.log("Background Push notification sent successfully.");
-            })
-            .catch(error => {
-                console.error("Push Notification Error:", error);
-            });
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: formData.toString()
+            }).catch(e => console.log(e));
         }
 
         function sendAdminInboxMessage() {
@@ -1052,12 +1208,19 @@
             showCustomModal("অপেক্ষা করুন", "মেসেজ পাঠানো হচ্ছে...");
             let msgId = 'MSG-' + Date.now();
             let dateStr = new Date().toLocaleDateString('en-GB') + " - " + new Date().toLocaleTimeString('en-US', {hour: '2-digit', minute:'2-digit'});
-            let payload = { id: msgId, text: text, date: dateStr };
+            
+            let payload = { 
+                id: msgId, 
+                text: text, 
+                date: dateStr,
+                senderId: (type === 'specific') ? globalUserData.id : null,
+                senderName: (type === 'specific') ? "অ্যাডমিন (" + globalUserData.name + ")" : null,
+                type: 'admin'
+            };
 
             if(type === "all") {
                 db.ref('messages/global/' + msgId).set(payload).then(() => {
-                    sendPushNotificationViaServer("মানব কল্যাণ ফোরাম নতুন বার্তা", text);
-                    showCustomModal("সফল", "সকল সদস্যের ইনবক্সে এবং পুশ নোটিফিকেশন পাঠানো হয়েছে!");
+                    showCustomModal("সফল", "সকল সদস্যের ইনবক্সে মেসেজ পাঠানো হয়েছে! (নোটিফিকেশন অফ)");
                     document.getElementById("adminMsgText").value = "";
                 });
             } else {
@@ -1065,8 +1228,7 @@
                 if(targetId === "") { showCustomModal("সতর্কতা", "নির্দিষ্ট সদস্যের আইডি নাম্বার সিলেক্ট করুন!"); return; }
                 
                 db.ref('messages/private/' + targetId + '/' + msgId).set(payload).then(() => {
-                    sendPushNotificationViaServer("মানব কল্যাণ ফোরাম পার্সোনাল বার্তা", text);
-                    showCustomModal("সফল", targetId + " সদস্যের ইনবক্সে এবং পুশ নোটিফিকেশন পাঠানো হয়েছে!");
+                    showCustomModal("সফল", targetId + " সদস্যের ইনবক্সে মেসেজ পাঠানো হয়েছে!");
                     document.getElementById("adminMsgText").value = "";
                     document.getElementById("adminMsgTargetId").value = "";
                     document.getElementById("adminMsgSearchInput").value = "";
@@ -1116,7 +1278,6 @@
             if (name !== "" && phone !== "" && govtId !== "") {
                 showCustomModal("অপেক্ষা করুন", "রেজিস্ট্রেশন হচ্ছে...");
                 
-                // নতুন ইউজারের ক্ষেত্রে পুরোনো মেসেজ ও রিকুয়েষ্ট পপ-আপ না হওয়ার জন্য मौजूदा ডাটা ফেচ করে ফিল্টার করা
                 Promise.all([
                     db.ref('users').once('value'),
                     db.ref('messages/global').once('value'),
@@ -1165,7 +1326,8 @@
                         govtIdNumber: govtId, photo: currentBase64Image, 
                         dismissedRequests: existingDismissedReqs, 
                         readMessages: existingReadMsgs, 
-                        deletedMessages: ["dummy"]
+                        deletedMessages: ["dummy"],
+                        noticeAccess: false
                     };
 
                     db.ref('users/' + memberId).set(userData).then(() => {
@@ -1302,12 +1464,18 @@
             let needsUpdate = false;
 
             visibleMessages.forEach(m => {
-                let badge = m.isPrivate ? `<span style="background:#d32f2f; color:white; padding:2px 6px; border-radius:4px; font-size:10px;">পার্সোনাল মেসেজ</span>` : ``;
+                let badge = m.isPrivate ? `<span style="background:#d32f2f; color:white; padding:2px 6px; border-radius:4px; font-size:10px;">পার্সোনাল</span>` : ``;
+                let senderLabel = m.senderName ? m.senderName : 'মেসেজ';
+                let replyBtn = (m.senderId && m.senderId !== globalUserData.id) ? `<button onclick="openReplyModal('${m.senderId}', '${m.senderName}')" style="background:#e3f2fd; color:#1976d2; border:1px solid #bbdefb; padding:6px 12px; border-radius:6px; font-weight:bold; cursor:pointer; font-size:12px;">↩ রিপ্লাই</button>` : '';
+
                 html += `
                     <div class="inbox-card">
-                        <h4><span>💬 মেসেজ ${badge}</span> <span class="inbox-date">${m.date}</span></h4>
-                        <p style="margin-bottom:10px;">${m.text.replace(/\n/g, '<br>')}</p>
-                        <button onclick="deleteInboxMessage('${m.id}')" style="background:#ffebee; color:#d32f2f; border:1px solid #ffcdd2; padding:6px 12px; border-radius:6px; font-weight:bold; cursor:pointer; font-size:12px;">✖ ডিলেট</button>
+                        <h4><span>💬 ${senderLabel} ${badge}</span> <span class="inbox-date">${m.date}</span></h4>
+                        <p style="margin-bottom:12px;">${m.text.replace(/\n/g, '<br>')}</p>
+                        <div style="display:flex; gap:10px;">
+                            ${replyBtn}
+                            <button onclick="deleteInboxMessage('${m.id}')" style="background:#ffebee; color:#d32f2f; border:1px solid #ffcdd2; padding:6px 12px; border-radius:6px; font-weight:bold; cursor:pointer; font-size:12px;">✖ ডিলেট</button>
+                        </div>
                     </div>
                 `;
                 if(!readMsgs.includes(m.id)) {
@@ -1323,6 +1491,36 @@
                     updateInboxBadge();
                 });
             }
+        }
+
+        function openReplyModal(targetId, targetName) {
+            document.getElementById("replyModalTargetId").value = targetId;
+            document.getElementById("replyModalTitle").innerText = targetName + " কে রিপ্লাই দিন";
+            document.getElementById("replyModalText").value = "";
+            document.getElementById("replyModal").style.display = "flex";
+        }
+
+        function sendReplyMessage() {
+            let targetId = document.getElementById("replyModalTargetId").value;
+            let text = document.getElementById("replyModalText").value.trim();
+            if(text === "") { showCustomModal("সতর্কতা", "মেসেজ লিখুন!"); return; }
+            
+            let msgId = 'MSG-' + Date.now();
+            let dateStr = new Date().toLocaleDateString('en-GB') + " - " + new Date().toLocaleTimeString('en-US', {hour: '2-digit', minute:'2-digit'});
+            
+            let payload = { 
+                id: msgId, 
+                text: text, 
+                date: dateStr,
+                senderId: globalUserData.id,
+                senderName: globalUserData.name,
+                type: 'reply'
+            };
+            
+            db.ref('messages/private/' + targetId + '/' + msgId).set(payload).then(() => {
+                document.getElementById("replyModal").style.display = "none";
+                showCustomModal("সফল", "রিপ্লাই সফলভাবে পাঠানো হয়েছে!");
+            });
         }
 
         function deleteInboxMessage(id) {
@@ -1342,6 +1540,19 @@
         function setupRealtimeListeners() {
             setupTimeBasedGreeting();
             setInterval(setupTimeBasedGreeting, 60000); 
+            
+            db.ref('users').on('value', snap => {
+                allUsersData = snap.exists() ? snap.val() : {};
+                if(document.getElementById('adminScreen').classList.contains('active')) {
+                    if (document.getElementById('accMainComm').style.display === 'block') loadAdminMainCommMembers();
+                    if (document.getElementById('accAdvComm').style.display === 'block') loadAdminAdvCommMembers();
+                }
+                if(globalUserData) {
+                    let updatedMe = allUsersData[globalUserData.id];
+                    if(updatedMe) globalUserData.noticeAccess = updatedMe.noticeAccess;
+                    setupHomeScreenProfile();
+                }
+            });
 
             let globalMsgSnap = null;
             let privateMsgSnap = null;
@@ -1419,12 +1630,28 @@
 
             db.ref('committees').on('value', snapshot => {
                 globalCommittees = snapshot.exists() ? snapshot.val() : {};
+                
                 if(document.getElementById('upazilaCommitteeScreen').classList.contains('active')) {
-                    renderCommitteeView('upazila');
+                    renderSpecificCommitteeView('upazila', 'members', 'upazilaCommitteeContent');
                 }
-                let activeUnion = document.getElementById("unionDetailTitle").innerText.replace(" ইউনিয়ন কমিটি", "");
+                if(document.getElementById('advisoryUpazilaScreen').classList.contains('active')) {
+                    renderSpecificCommitteeView('upazila', 'advisors', 'advisoryUpazilaContent');
+                }
+                
+                let activeUnionTitle = document.getElementById("unionDetailTitle").innerText;
+                let activeUnion = activeUnionTitle.replace(" কার্যনির্বাহী কমিটি", "");
                 if(document.getElementById('unionDetailScreen').classList.contains('active') && activeUnion) {
-                    renderCommitteeView(activeUnion);
+                    renderSpecificCommitteeView(activeUnion, 'members', 'unionDetailContent');
+                }
+                
+                let activeAdvisoryTitle = document.getElementById("advisoryUnionDetailTitle").innerText;
+                let activeAdvisory = activeAdvisoryTitle.replace(" উপদেষ্টা কমিটি", "");
+                if(document.getElementById('advisoryUnionDetailScreen').classList.contains('active') && activeAdvisory) {
+                    renderSpecificCommitteeView(activeAdvisory, 'advisors', 'advisoryUnionDetailContent');
+                }
+                
+                if(document.getElementById('profileScreen').classList.contains('active')) {
+                    checkMyCommittees();
                 }
             });
         }
@@ -1434,10 +1661,95 @@
                 document.getElementById("hpImg").src = globalUserData.photo; document.getElementById("hpName").innerText = globalUserData.name;
                 document.getElementById("hpId").innerText = "সদস্য নং: " + globalUserData.id; document.getElementById("homeProfileSection").style.display = "block";
                 
-                if(globalUserData.phone === ADMIN_PHONE) { document.getElementById('adminPanelBtn').style.display = "block"; } 
-                else { document.getElementById('adminPanelBtn').style.display = "none"; }
+                let adminBtn = document.getElementById('adminPanelBtn');
+                
+                if(globalUserData.phone === ADMIN_PHONE) { 
+                    adminBtn.style.display = "block"; 
+                    document.getElementById('adminPanelBtnTitle').innerText = "⚙️ অ্যাডমিন প্যানেল";
+                    document.getElementById('adminPanelBtnDesc').innerText = "রক্তদাতা যুক্ত, মেসেজ পাঠানো ও কন্ট্রোল";
+                } 
+                else if (globalUserData.noticeAccess === true) {
+                    adminBtn.style.display = "block"; 
+                    document.getElementById('adminPanelBtnTitle').innerText = "📢 নোটিশ প্যানেল";
+                    document.getElementById('adminPanelBtnDesc').innerText = "সাংগঠনিক নিউজ আপডেট করুন";
+                }
+                else { 
+                    adminBtn.style.display = "none"; 
+                }
+                
                 updateInboxBadge();
+                checkMyCommittees();
             }
+        }
+        
+        function checkMyCommittees() {
+            if(!globalUserData) return;
+            myCommitteeList = [];
+            Object.keys(globalCommittees).forEach(comType => {
+                let comObj = globalCommittees[comType];
+                let isMember = false;
+                if(comObj.advisors && Object.keys(comObj.advisors).includes(globalUserData.id)) isMember = true;
+                if(comObj.members && Object.keys(comObj.members).includes(globalUserData.id)) isMember = true;
+                if(isMember) {
+                    let dispName = (comType === 'upazila') ? "উপজেলা কমিটি" : comType + " ইউনিয়ন কমিটি";
+                    myCommitteeList.push({ id: comType, name: dispName });
+                }
+            });
+            
+            if(myCommitteeList.length > 0) {
+                document.getElementById("committeeMsgBtnContainer").style.display = "block";
+            } else {
+                document.getElementById("committeeMsgBtnContainer").style.display = "none";
+            }
+        }
+
+        function openCommitteeMessaging() {
+            let select = document.getElementById("myCommitteesSelect");
+            select.innerHTML = "";
+            myCommitteeList.forEach(c => {
+                select.innerHTML += `<option value="${c.id}">${c.name}</option>`;
+            });
+            showScreen('committeeMessagingScreen');
+        }
+
+        function sendCommitteeMessage() {
+            let comId = document.getElementById("myCommitteesSelect").value;
+            let text = document.getElementById("myCommitteeMsgText").value.trim();
+            if(text === "") { showCustomModal("সতর্কতা", "মেসেজ লিখুন!"); return; }
+            
+            showCustomModal("অপেক্ষা করুন", "কমিটির সদস্যদের মেসেজ পাঠানো হচ্ছে...");
+            
+            let comObj = globalCommittees[comId] || {};
+            let targetUids = [];
+            if(comObj.advisors) Object.keys(comObj.advisors).forEach(uid => { if(uid !== globalUserData.id) targetUids.push(uid); });
+            if(comObj.members) Object.keys(comObj.members).forEach(uid => { if(uid !== globalUserData.id) targetUids.push(uid); });
+            
+            if(targetUids.length === 0) {
+                showCustomModal("সতর্কতা", "এই কমিটিতে আপনি ছাড়া আর কোনো সদস্য নেই!");
+                return;
+            }
+            
+            let msgId = 'MSG-' + Date.now();
+            let dateStr = new Date().toLocaleDateString('en-GB') + " - " + new Date().toLocaleTimeString('en-US', {hour: '2-digit', minute:'2-digit'});
+            let payload = { 
+                id: msgId, 
+                text: "(কমিটি থেকে বার্তা)\n" + text, 
+                date: dateStr,
+                senderId: globalUserData.id,
+                senderName: globalUserData.name,
+                type: 'committee' 
+            };
+            
+            let promises = [];
+            targetUids.forEach(uid => {
+                promises.push(db.ref('messages/private/' + uid + '/' + msgId).set(payload));
+            });
+            
+            Promise.all(promises).then(() => {
+                showCustomModal("সফল", "কমিটির সকল সদস্যের ইনবক্সে মেসেজ পাঠানো হয়েছে! (নোটিফিকেশন অফ)");
+                document.getElementById("myCommitteeMsgText").value = "";
+                showScreen("profileScreen");
+            });
         }
 
         function loadAdminTotalMembersCount() {
@@ -1500,7 +1812,8 @@
                         photo: "https://via.placeholder.com/150?text=Donor", fName: "-", profession: "স্বেচ্ছাসেবী", govtIdNumber: "-",
                         dismissedRequests: existingDismissedReqs,
                         readMessages: existingReadMsgs,
-                        deletedMessages: ["dummy"]
+                        deletedMessages: ["dummy"],
+                        noticeAccess: false
                     };
                     db.ref('users/' + memberId).set(donorData).then(() => {
                         showCustomModal("সফল!", "নতুন রক্তদাতা সফলভাবে যুক্ত হয়েছেন। সদস্য আইডি: " + memberId);
@@ -1552,127 +1865,116 @@
             if(query === "") return;
             resDiv.innerHTML = "খুঁজছি...";
 
-            db.ref('users').once('value').then(snapshot => {
-                if(snapshot.exists()) {
-                    let users = snapshot.val();
-                    let foundKey = null;
-                    let foundUser = null;
+            let foundKey = null;
+            let foundUser = null;
+            
+            Object.keys(allUsersData).forEach(key => {
+                let u = allUsersData[key];
+                let uName = (u.name || "").toLowerCase();
+                let uPhone = (u.phone || "").toLowerCase();
+                let uId = (u.id || "").toLowerCase();
 
-                    Object.keys(users).forEach(key => {
-                        let u = users[key];
-                        let uName = (u.name || "").toLowerCase();
-                        let uPhone = (u.phone || "").toLowerCase();
-                        let uId = (u.id || "").toLowerCase();
-
-                        if(uName.includes(query) || uPhone.includes(query) || uId.includes(query)) {
-                            foundKey = key;
-                            foundUser = u;
-                        }
-                    });
-
-                    if(foundUser) {
-                        resDiv.innerHTML = `
-                            <div class="home-profile-card" onclick="openAdminMemberEdit('${foundKey}')" style="border-left-color:#d32f2f;">
-                                <img src="${foundUser.photo}">
-                                <div class="details">
-                                    <h3 style="color:#d32f2f;">${foundUser.name}</h3>
-                                    <p>${foundUser.phone} | ${foundUser.id}</p>
-                                </div>
-                                <div class="arrow" style="color:#d32f2f; font-size:16px;">✏️ এডিট/রিমুভ</div>
-                            </div>`;
-                    } else {
-                        resDiv.innerHTML = "<p style='color:red; text-align:center;'>সদস্য পাওয়া যায়নি!</p>";
-                    }
-                } else {
-                    resDiv.innerHTML = "<p style='color:red; text-align:center;'>কোনো সদস্য নেই!</p>";
+                if(uName.includes(query) || uPhone.includes(query) || uId.includes(query)) {
+                    foundKey = key;
+                    foundUser = u;
                 }
             });
+
+            if(foundUser) {
+                resDiv.innerHTML = `
+                    <div class="home-profile-card" onclick="openAdminMemberEdit('${foundKey}')" style="border-left-color:#d32f2f;">
+                        <img src="${foundUser.photo}">
+                        <div class="details">
+                            <h3 style="color:#d32f2f;">${foundUser.name}</h3>
+                            <p>${foundUser.phone} | ${foundUser.id}</p>
+                        </div>
+                        <div class="arrow" style="color:#d32f2f; font-size:16px;">✏️ এডিট/রিমুভ</div>
+                    </div>`;
+            } else {
+                resDiv.innerHTML = "<p style='color:red; text-align:center;'>সদস্য পাওয়া যায়নি!</p>";
+            }
         }
 
         let editingUserKeyAdmin = null;
         function openAdminMemberEdit(userKey) {
-            db.ref('users/' + userKey).once('value').then(snap => {
-                let u = snap.val();
-                editingUserKeyAdmin = userKey;
-                adminEditingUserBase64 = u.photo;
-                document.getElementById("adminEditMemberPreview").src = adminEditingUserBase64;
-                document.getElementById("adminEditMemberKey").value = userKey;
-                document.getElementById("adminEditMemberIdNum").value = u.id || "";
-                document.getElementById("adminEditName").value = u.name;
-                document.getElementById("adminEditDesignation").value = u.designation;
-                document.getElementById("adminEditFName").value = u.fName || "";
-                document.getElementById("adminEditVillage").value = u.village || "";
-                document.getElementById("adminEditUnion").value = u.union || "১নং উত্তর চর আবাবিল";
-                document.getElementById("adminEditGroup").value = u.group || "A+";
-                document.getElementById("adminEditLastDonationDate").value = u.lastDonationDate || "";
-                document.getElementById("adminEditPhone").value = u.phone;
-                showScreen("adminEditMemberScreen");
-            });
+            let u = allUsersData[userKey];
+            if(!u) return;
+            editingUserKeyAdmin = userKey;
+            adminEditingUserBase64 = u.photo;
+            document.getElementById("adminEditMemberPreview").src = adminEditingUserBase64;
+            document.getElementById("adminEditMemberKey").value = userKey;
+            document.getElementById("adminEditMemberIdNum").value = u.id || "";
+            document.getElementById("adminEditName").value = u.name;
+            document.getElementById("adminEditDesignation").value = u.designation;
+            document.getElementById("adminEditFName").value = u.fName || "";
+            document.getElementById("adminEditVillage").value = u.village || "";
+            document.getElementById("adminEditUnion").value = u.union || "১নং উত্তর চর আবাবিল";
+            document.getElementById("adminEditGroup").value = u.group || "A+";
+            document.getElementById("adminEditLastDonationDate").value = u.lastDonationDate || "";
+            document.getElementById("adminEditPhone").value = u.phone;
+            showScreen("adminEditMemberScreen");
         }
 
         function saveAdminMemberEdit() {
             if(!editingUserKeyAdmin) return;
             let newDesiredId = document.getElementById("adminEditMemberIdNum").value.trim().toUpperCase();
-            
             showCustomModal("অপেক্ষা করুন", "আপডেট হচ্ছে...");
 
-            db.ref('users').once('value').then(snapshot => {
-                let users = snapshot.val() || {};
-                let oldUserObj = users[editingUserKeyAdmin];
-                let oldId = oldUserObj.id;
+            let oldUserObj = allUsersData[editingUserKeyAdmin];
+            let oldId = oldUserObj.id;
 
-                let updatedData = {
-                    id: newDesiredId,
-                    name: document.getElementById("adminEditName").value,
-                    designation: document.getElementById("adminEditDesignation").value,
-                    fName: document.getElementById("adminEditFName").value,
-                    village: document.getElementById("adminEditVillage").value,
-                    union: document.getElementById("adminEditUnion").value,
-                    group: document.getElementById("adminEditGroup").value,
-                    lastDonationDate: document.getElementById("adminEditLastDonationDate").value,
-                    phone: document.getElementById("adminEditPhone").value,
-                    photo: adminEditingUserBase64,
-                    password: oldUserObj.password || DEFAULT_PIN,
-                    profession: oldUserObj.profession || "স্বেচ্ছাসেবী",
-                    govtIdNumber: oldUserObj.govtIdNumber || "-",
-                    idType: oldUserObj.idType || "ভোটার আইডি",
-                    dismissedRequests: oldUserObj.dismissedRequests || ["dummy"],
-                    readMessages: oldUserObj.readMessages || ["dummy"],
-                    deletedMessages: oldUserObj.deletedMessages || ["dummy"]
-                };
+            let updatedData = {
+                id: newDesiredId,
+                name: document.getElementById("adminEditName").value,
+                designation: document.getElementById("adminEditDesignation").value,
+                fName: document.getElementById("adminEditFName").value,
+                village: document.getElementById("adminEditVillage").value,
+                union: document.getElementById("adminEditUnion").value,
+                group: document.getElementById("adminEditGroup").value,
+                lastDonationDate: document.getElementById("adminEditLastDonationDate").value,
+                phone: document.getElementById("adminEditPhone").value,
+                photo: adminEditingUserBase64,
+                password: oldUserObj.password || DEFAULT_PIN,
+                profession: oldUserObj.profession || "স্বেচ্ছাসেবী",
+                govtIdNumber: oldUserObj.govtIdNumber || "-",
+                idType: oldUserObj.idType || "ভোটার আইডি",
+                dismissedRequests: oldUserObj.dismissedRequests || ["dummy"],
+                readMessages: oldUserObj.readMessages || ["dummy"],
+                deletedMessages: oldUserObj.deletedMessages || ["dummy"],
+                noticeAccess: oldUserObj.noticeAccess || false
+            };
 
-                let conflictingKey = null;
-                Object.keys(users).forEach(k => {
-                    if(users[k].id === newDesiredId && k !== editingUserKeyAdmin) {
-                        conflictingKey = k;
-                    }
-                });
-
-                if(conflictingKey) {
-                    let conflictUserObj = users[conflictingKey];
-                    conflictUserObj.id = oldId;
-
-                    let updates = {};
-                    updates[editingUserKeyAdmin] = null; 
-                    updates[conflictingKey] = null;      
-                    updates[newDesiredId] = updatedData;  
-                    updates[oldId] = conflictUserObj;     
-
-                    db.ref('users').update(updates).then(() => {
-                        showCustomModal("সফল", "সদস্য নং সফলভাবে অদলবদল (Swap) করে আপডেট করা হয়েছে।");
-                        showScreen("adminScreen");
-                    });
-                } else {
-                    let updates = {};
-                    updates[oldId] = null;
-                    updates[newDesiredId] = updatedData;
-
-                    db.ref('users').update(updates).then(() => {
-                        showCustomModal("সফল", "সদস্যের তথ্য ও আইডি আপডেট হয়েছে।");
-                        showScreen("adminScreen");
-                    });
+            let conflictingKey = null;
+            Object.keys(allUsersData).forEach(k => {
+                if(allUsersData[k].id === newDesiredId && k !== editingUserKeyAdmin) {
+                    conflictingKey = k;
                 }
             });
+
+            if(conflictingKey) {
+                let conflictUserObj = allUsersData[conflictingKey];
+                conflictUserObj.id = oldId;
+
+                let updates = {};
+                updates[editingUserKeyAdmin] = null; 
+                updates[conflictingKey] = null;     
+                updates[newDesiredId] = updatedData;  
+                updates[oldId] = conflictUserObj;     
+
+                db.ref('users').update(updates).then(() => {
+                    showCustomModal("সফল", "সদস্য নং সফলভাবে অদলবদল (Swap) করে আপডেট করা হয়েছে।");
+                    showScreen("adminScreen");
+                });
+            } else {
+                let updates = {};
+                updates[oldId] = null;
+                updates[newDesiredId] = updatedData;
+
+                db.ref('users').update(updates).then(() => {
+                    showCustomModal("সফল", "সদস্যের তথ্য ও আইডি আপডেট হয়েছে।");
+                    showScreen("adminScreen");
+                });
+            }
         }
 
         function deleteAdminMember() {
@@ -1686,27 +1988,199 @@
             });
         }
 
-        function loadCommitteeDataForAdmin() {
-            let type = document.getElementById("adminCommitteeType").value;
-            if(globalCommittees && globalCommittees[type]) {
-                document.getElementById("adminCommitteeDesc").value = globalCommittees[type];
+        // =======================================================================
+        // সম্পূর্ণ নতুন আলাদা সেকশন: Main Committee (কার্যনির্বাহী) Admin Logic
+        // =======================================================================
+        function searchUserForMainComm() {
+            let query = document.getElementById("adminMainCommSearchInput").value.trim().toLowerCase();
+            let resDiv = document.getElementById("adminMainCommSearchResult");
+            if(query.length < 2) { resDiv.style.display = "none"; return; }
+
+            let html = "";
+            Object.keys(allUsersData).forEach(k => {
+                let u = allUsersData[k];
+                if((u.name||"").toLowerCase().includes(query) || (u.phone||"").toLowerCase().includes(query) || (u.id||"").toLowerCase().includes(query)) {
+                    html += `<div style="padding:10px; border-bottom:1px solid #eee; cursor:pointer; display:flex; align-items:center; gap:10px;" onclick="selectMainCommUser('${k}', '${u.name}')">
+                        <img src="${u.photo}" style="width:30px; height:30px; border-radius:50%;">
+                        <div><strong>${u.name}</strong> <br><span style="font-size:12px; color:#1976d2;">${u.id} | ${u.phone}</span></div>
+                    </div>`;
+                }
+            });
+            if(html !== "") {
+                resDiv.innerHTML = html;
+                resDiv.style.display = "block";
             } else {
-                document.getElementById("adminCommitteeDesc").value = "";
+                resDiv.innerHTML = "<div style='padding:10px; color:red;'>সদস্য পাওয়া যায়নি!</div>";
+                resDiv.style.display = "block";
             }
         }
 
-        function saveCommitteeData() {
-            let pin = document.getElementById("adminPinInput").value;
-            if(pin !== DEFAULT_PIN) {
-                showCustomModal("ভুল পিন", "সঠিক পিন (1234) দিন।");
-                return;
-            }
-            let type = document.getElementById("adminCommitteeType").value;
-            let desc = document.getElementById("adminCommitteeDesc").value;
-            db.ref('committees/' + type).set(desc).then(() => {
-                showCustomModal("সফল", "কমিটি সফলভাবে আপডেট করা হয়েছে।");
+        function selectMainCommUser(uid, name) {
+            document.getElementById("adminMainCommSelectedUid").value = uid;
+            document.getElementById("adminMainCommSearchInput").value = "";
+            document.getElementById("adminMainCommSearchResult").style.display = "none";
+            document.getElementById("adminMainCommSelectedDisplay").innerText = "✅ নির্বাচিত: " + name + " (" + uid + ")";
+        }
+
+        function addMemberToMainComm() {
+            let pin = document.getElementById("adminMainCommPin").value;
+            if(pin !== DEFAULT_PIN) { showCustomModal("ভুল পিন", "সঠিক পিন দিন।"); return; }
+            
+            let comType = document.getElementById("adminMainCommitteeType").value;
+            let uid = document.getElementById("adminMainCommSelectedUid").value;
+            let role = document.getElementById("adminMainCommRole").value.trim();
+            let priority = parseInt(document.getElementById("adminMainCommPriority").value) || 99;
+            
+            if(!uid || role === "") { showCustomModal("সতর্কতা", "সদস্য নির্বাচন করুন এবং পদবী লিখুন!"); return; }
+            
+            db.ref(`committees/${comType}/members/${uid}`).set({
+                role: role, priority: priority
+            }).then(() => {
+                showCustomModal("সফল", "কার্যনির্বাহী কমিটিতে সফলভাবে যুক্ত করা হয়েছে।");
+                document.getElementById("adminMainCommSelectedUid").value = "";
+                document.getElementById("adminMainCommSelectedDisplay").innerText = "";
+                document.getElementById("adminMainCommRole").value = "";
+                document.getElementById("adminMainCommPriority").value = "";
+                loadAdminMainCommMembers(); 
             });
         }
+
+        function loadAdminMainCommMembers() {
+            let comType = document.getElementById("adminMainCommitteeType").value;
+            let listDiv = document.getElementById("adminCurrentMainCommMembers");
+            listDiv.innerHTML = "লোড হচ্ছে...";
+            
+            if(globalCommittees && globalCommittees[comType] && globalCommittees[comType]['members']) {
+                let members = globalCommittees[comType]['members'];
+                let sortedUids = Object.keys(members).sort((a,b) => members[a].priority - members[b].priority);
+                
+                let html = "";
+                sortedUids.forEach(uid => {
+                    let uData = allUsersData[uid];
+                    if(uData) {
+                        html += `
+                            <div style="background:#fff; border:1px solid #ddd; padding:10px; border-radius:8px; margin-bottom:8px; display:flex; align-items:center; justify-content:space-between;">
+                                <div style="display:flex; align-items:center; gap:10px;">
+                                    <img src="${uData.photo}" style="width:40px; height:40px; border-radius:50%; object-fit:cover;">
+                                    <div>
+                                        <h4 style="margin:0; font-size:14px; color:#1976d2;">${uData.name}</h4>
+                                        <p style="margin:0; font-size:12px; color:#555; font-weight:bold;">${members[uid].role} (ক্রমিক: ${members[uid].priority})</p>
+                                    </div>
+                                </div>
+                                <button onclick="removeMainCommMember('${comType}', '${uid}')" style="background:#ffebee; color:#d32f2f; border:none; padding:5px 10px; border-radius:4px; font-weight:bold; cursor:pointer;">✖ রিমুভ</button>
+                            </div>
+                        `;
+                    }
+                });
+                listDiv.innerHTML = html !== "" ? html : "কমিটিতে কোনো সদস্য নেই।";
+            } else {
+                listDiv.innerHTML = "কমিটিতে কোনো সদস্য নেই।";
+            }
+        }
+        
+        function removeMainCommMember(comType, uid) {
+            showCustomModal("সতর্কতা", "কার্যনির্বাহী কমিটি থেকে রিমুভ করতে চান?", true, function() {
+                db.ref(`committees/${comType}/members/${uid}`).remove().then(() => { loadAdminMainCommMembers(); });
+            });
+        }
+
+        // =======================================================================
+        // সম্পূর্ণ নতুন আলাদা সেকশন: Advisory Committee (উপদেষ্টা) Admin Logic
+        // =======================================================================
+        function searchUserForAdvComm() {
+            let query = document.getElementById("adminAdvCommSearchInput").value.trim().toLowerCase();
+            let resDiv = document.getElementById("adminAdvCommSearchResult");
+            if(query.length < 2) { resDiv.style.display = "none"; return; }
+
+            let html = "";
+            Object.keys(allUsersData).forEach(k => {
+                let u = allUsersData[k];
+                if((u.name||"").toLowerCase().includes(query) || (u.phone||"").toLowerCase().includes(query) || (u.id||"").toLowerCase().includes(query)) {
+                    html += `<div style="padding:10px; border-bottom:1px solid #eee; cursor:pointer; display:flex; align-items:center; gap:10px;" onclick="selectAdvCommUser('${k}', '${u.name}')">
+                        <img src="${u.photo}" style="width:30px; height:30px; border-radius:50%;">
+                        <div><strong>${u.name}</strong> <br><span style="font-size:12px; color:#e65100;">${u.id} | ${u.phone}</span></div>
+                    </div>`;
+                }
+            });
+            if(html !== "") {
+                resDiv.innerHTML = html;
+                resDiv.style.display = "block";
+            } else {
+                resDiv.innerHTML = "<div style='padding:10px; color:red;'>সদস্য পাওয়া যায়নি!</div>";
+                resDiv.style.display = "block";
+            }
+        }
+
+        function selectAdvCommUser(uid, name) {
+            document.getElementById("adminAdvCommSelectedUid").value = uid;
+            document.getElementById("adminAdvCommSearchInput").value = "";
+            document.getElementById("adminAdvCommSearchResult").style.display = "none";
+            document.getElementById("adminAdvCommSelectedDisplay").innerText = "✅ নির্বাচিত: " + name + " (" + uid + ")";
+        }
+
+        function addMemberToAdvComm() {
+            let pin = document.getElementById("adminAdvCommPin").value;
+            if(pin !== DEFAULT_PIN) { showCustomModal("ভুল পিন", "সঠিক পিন দিন।"); return; }
+            
+            let comType = document.getElementById("adminAdvCommitteeType").value;
+            let uid = document.getElementById("adminAdvCommSelectedUid").value;
+            let role = document.getElementById("adminAdvCommRole").value.trim();
+            let priority = parseInt(document.getElementById("adminAdvCommPriority").value) || 99;
+            
+            if(!uid || role === "") { showCustomModal("সতর্কতা", "সদস্য নির্বাচন করুন এবং পদবী লিখুন!"); return; }
+            
+            db.ref(`committees/${comType}/advisors/${uid}`).set({
+                role: role, priority: priority
+            }).then(() => {
+                showCustomModal("সফল", "উপদেষ্টা কমিটিতে সফলভাবে যুক্ত করা হয়েছে।");
+                document.getElementById("adminAdvCommSelectedUid").value = "";
+                document.getElementById("adminAdvCommSelectedDisplay").innerText = "";
+                document.getElementById("adminAdvCommRole").value = "";
+                document.getElementById("adminAdvCommPriority").value = "";
+                loadAdminAdvCommMembers(); 
+            });
+        }
+
+        function loadAdminAdvCommMembers() {
+            let comType = document.getElementById("adminAdvCommitteeType").value;
+            let listDiv = document.getElementById("adminCurrentAdvCommMembers");
+            listDiv.innerHTML = "লোড হচ্ছে...";
+            
+            if(globalCommittees && globalCommittees[comType] && globalCommittees[comType]['advisors']) {
+                let members = globalCommittees[comType]['advisors'];
+                let sortedUids = Object.keys(members).sort((a,b) => members[a].priority - members[b].priority);
+                
+                let html = "";
+                sortedUids.forEach(uid => {
+                    let uData = allUsersData[uid];
+                    if(uData) {
+                        html += `
+                            <div style="background:#fff; border:1px solid #ddd; padding:10px; border-radius:8px; margin-bottom:8px; display:flex; align-items:center; justify-content:space-between;">
+                                <div style="display:flex; align-items:center; gap:10px;">
+                                    <img src="${uData.photo}" style="width:40px; height:40px; border-radius:50%; object-fit:cover;">
+                                    <div>
+                                        <h4 style="margin:0; font-size:14px; color:#e65100;">${uData.name}</h4>
+                                        <p style="margin:0; font-size:12px; color:#555; font-weight:bold;">${members[uid].role} (ক্রমিক: ${members[uid].priority})</p>
+                                    </div>
+                                </div>
+                                <button onclick="removeAdvCommMember('${comType}', '${uid}')" style="background:#ffebee; color:#d32f2f; border:none; padding:5px 10px; border-radius:4px; font-weight:bold; cursor:pointer;">✖ রিমুভ</button>
+                            </div>
+                        `;
+                    }
+                });
+                listDiv.innerHTML = html !== "" ? html : "উপদেষ্টা কমিটিতে কোনো সদস্য নেই।";
+            } else {
+                listDiv.innerHTML = "উপদেষ্টা কমিটিতে কোনো সদস্য নেই।";
+            }
+        }
+        
+        function removeAdvCommMember(comType, uid) {
+            showCustomModal("সতর্কতা", "উপদেষ্টা কমিটি থেকে রিমুভ করতে চান?", true, function() {
+                db.ref(`committees/${comType}/advisors/${uid}`).remove().then(() => { loadAdminAdvCommMembers(); });
+            });
+        }
+        // =======================================================================
+
 
         function updateAdminNews() {
             let newsText = document.getElementById("adminNewsInput").value;
@@ -1720,6 +2194,23 @@
                 showCustomModal("সফল", "নিউজ ডিলেট করা হয়েছে।");
                 document.getElementById("adminNewsInput").value = "";
                 showScreen('homeScreen');
+            });
+        }
+        
+        function grantNoticeAccess(isGrant) {
+            let targetId = document.getElementById("noticeAccessUserId").value.trim().toUpperCase();
+            if(!targetId) { showCustomModal("সতর্কতা", "সদস্য আইডি দিন!"); return; }
+            
+            db.ref('users').orderByChild('id').equalTo(targetId).once('value').then(snap => {
+                if(snap.exists()) {
+                    let key = Object.keys(snap.val())[0];
+                    db.ref('users/' + key + '/noticeAccess').set(isGrant).then(() => {
+                        showCustomModal("সফল", isGrant ? "নোটিশ আপডেট এক্সেস দেওয়া হয়েছে।" : "এক্সেস রিমুভ করা হয়েছে।");
+                        document.getElementById("noticeAccessUserId").value = "";
+                    });
+                } else {
+                    showCustomModal("সতর্কতা", "এই আইডিতে কোনো সদস্য নেই!");
+                }
             });
         }
 
@@ -1840,20 +2331,85 @@
             });
         }
 
-        function renderCommitteeView(key) {
-            let contentDiv = (key === 'upazila') ? document.getElementById("upazilaCommitteeContent") : document.getElementById("unionDetailContent");
-            if(globalCommittees && globalCommittees[key]) {
-                let text = globalCommittees[key];
-                contentDiv.innerHTML = `<div class="committee-card"><p>${text.replace(/\n/g, '<br>')}</p></div>`;
+        // ================= ডায়নামিক কমিটি রেন্ডারিং =================
+        function renderSpecificCommitteeView(comType, comCategory, containerId) {
+            let contentDiv = document.getElementById(containerId);
+            contentDiv.innerHTML = "";
+            let html = "";
+            
+            if(globalCommittees && globalCommittees[comType] && globalCommittees[comType][comCategory]) {
+                let membersObj = globalCommittees[comType][comCategory];
+                if(Object.keys(membersObj).length > 0) {
+                    html += `<div class="committee-grid">`;
+                    let sortedUids = Object.keys(membersObj).sort((a,b) => membersObj[a].priority - membersObj[b].priority);
+                    sortedUids.forEach(uid => {
+                        let uData = allUsersData[uid];
+                        if(uData) {
+                            html += `
+                                <div class="comm-member-card ${comCategory === 'advisors' ? 'advisory' : ''}" onclick="openPublicProfile('${uid}', '${membersObj[uid].role}')">
+                                    <img src="${uData.photo}" onerror="this.src='https://via.placeholder.com/75/00796b/fff?text=Photo'">
+                                    <h4>${uData.name}</h4>
+                                    <p>${membersObj[uid].role}</p>
+                                </div>
+                            `;
+                        }
+                    });
+                    html += `</div>`;
+                }
+            }
+            
+            if(html === "") {
+                contentDiv.innerHTML = `<div class="committee-card"><p>এই কমিটিতে কোনো সদস্য যুক্ত নেই।</p></div>`;
             } else {
-                contentDiv.innerHTML = `<div class="committee-card"><p>এই কমিটির তথ্য এখনো আপডেট করা হয়নি।</p></div>`;
+                contentDiv.innerHTML = html;
             }
         }
-
+        
         function openUnionDetail(unionName) {
-            document.getElementById("unionDetailTitle").innerText = unionName + " ইউনিয়ন কমিটি";
-            renderCommitteeView(unionName);
+            document.getElementById("unionDetailTitle").innerText = unionName + " কার্যনির্বাহী কমিটি";
+            renderSpecificCommitteeView(unionName, 'members', 'unionDetailContent');
             showScreen("unionDetailScreen");
+        }
+        
+        function openAdvisoryUnionDetail(unionName) {
+            document.getElementById("advisoryUnionDetailTitle").innerText = unionName + " উপদেষ্টা কমিটি";
+            renderSpecificCommitteeView(unionName, 'advisors', 'advisoryUnionDetailContent');
+            showScreen("advisoryUnionDetailScreen");
+        }
+
+        function openPublicProfile(uid, commRole) {
+            let uData = allUsersData[uid];
+            if(!uData) return;
+            
+            let html = `
+                <div class="profile-card" style="margin-top: 10px;">
+                    <div style="text-align: center; margin-bottom: 25px;">
+                        <img src="${uData.photo}" onerror="this.src='https://via.placeholder.com/120/00796b/ffffff?text=Photo'" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 5px 15px rgba(0,121,107,0.3);">
+                        <h2 style="margin: 15px 0 5px; color: #d32f2f; font-size: 24px;">${uData.name}</h2>
+                        <p style="margin: 0; font-size: 14px; color: #718096; font-weight: bold; background: #edf2f7; display: inline-block; padding: 4px 12px; border-radius: 20px;">${commRole || uData.designation}</p>
+                    </div>
+                    
+                    <div style="display:flex; gap:10px; justify-content:center; margin-bottom:20px;">
+                        <a href="tel:${uData.phone}" class="submit-btn" style="flex:1; background:#388e3c; text-decoration:none;"><span style="font-size:18px;">📞</span> কল দিন</a>
+                        <button onclick="openReplyModal('${uData.id}', '${uData.name}')" class="submit-btn" style="flex:1; background:#1976d2;"><span style="font-size:18px;">✉️</span> SMS দিন</button>
+                    </div>
+                    
+                    <div class="info-container">
+                        <div class="info-row"><span class="info-label">সদস্য আইডি:</span> <span class="info-value">${uData.id}</span></div>
+                        <div class="info-row"><span class="info-label">রক্তের গ্রুপ:</span> <span class="info-value" style="color:#d32f2f; font-weight:800; font-size:18px;">${uData.group}</span></div>
+                        <div class="info-row"><span class="info-label">ইউনিয়ন:</span> <span class="info-value">${uData.union || 'রায়পুর'}</span></div>
+                        <div class="info-row"><span class="info-label">গ্রাম:</span> <span class="info-value">${uData.village || '-'}</span></div>
+                        <div class="info-row"><span class="info-label">সর্বশেষ রক্তদান:</span> <span class="info-value" style="color:#388e3c; font-weight:bold;">${uData.lastDonationDate || 'দেওয়া নেই'}</span></div>
+                    </div>
+                </div>
+            `;
+            
+            document.getElementById("publicProfileContent").innerHTML = html;
+            showScreen('publicProfileScreen');
+        }
+        
+        function goBackFromPublicProfile() {
+            showScreen(currentPublicScreenSource);
         }
 
         function renderCategoryData(screenId) {
@@ -1987,9 +2543,7 @@
                     address: address, 
                     phone: phone 
                 }).then(() => {
-                    // 🔔 রক্তের জরুরি রিকুয়েষ্ট পোস্ট হওয়া মাত্রই সবার ফোনে পুশ নোটিফিকেশন যাবে
                     sendPushNotificationViaServer("🚨 জরুরি রক্তের রিকুয়েষ্ট (" + group + ")", "সমস্যা: " + problem + " | হাসপাতাল: " + hospital);
-                    
                     showCustomModal("সফল!", "রক্তের রিকুয়েষ্ট পোস্ট হয়েছে এবং সবার ফোনে নোটিফিকেশন পাঠানো হয়েছে।"); 
                     document.getElementById("reqProblem").value = ""; 
                     document.getElementById("reqHospital").value = ""; 
